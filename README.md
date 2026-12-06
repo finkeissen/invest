@@ -232,7 +232,7 @@ Invest-GT is related to the finkeissen research framework. See https://www.githu
 - [Pipeline Guide](./PIPELINE.md)
 - [Docs](./docs/)
 - [Decisions](./decisions/)
-- [Pipeline](./pipeline/)
+- Pipelines: [`pipeline1/`](./pipeline1/), [`pipeline2/`](./pipeline2/), [`pipeline3/`](./pipeline3/)
 
 Major root folders may include:
 
@@ -241,7 +241,7 @@ Major root folders may include:
 - `data/`
 - `docs/`
 - `models/`
-- `pipeline/`
+- `pipeline1/`, `pipeline2/`, `pipeline3/`
 - `reports/`
 - `runtime/`
 - `simulations/`
@@ -254,7 +254,6 @@ Start with:
 
 - `docs/overview.md`
 - `docs/personal-and-collective-investment.md`
-- `docs/life-portfolio-theory.md`
 - this `README.md`
 
 ### If you want the practical direction
@@ -262,20 +261,20 @@ Then read:
 
 - `docs/life-plan-compiler.md`
 - `docs/collateral-damage-and-externalities.md`
-- `pipeline/03_models/`
-- `pipeline/00_inputs/priorities/`
+- `pipeline1/03_models/`
+- `pipeline1/00_inputs/priorities/`
 
 ### If you want the full bottom-up structure
 Start with:
 
-1. `pipeline/00_inputs/`
-2. `pipeline/01_hypotheses/`
-3. `pipeline/02_agents/`
-4. `pipeline/03_models/`
-5. `pipeline/04_runtime/`
-6. `pipeline/05_simulations/`
-7. `pipeline/06_tests/`
-8. `pipeline/07_reports/`
+1. `pipeline1/00_inputs/`
+2. `pipeline1/01_hypotheses/`
+3. `pipeline1/02_agents/`
+4. `pipeline1/03_models/`
+5. `pipeline1/04_runtime/`
+6. `pipeline1/05_simulations/`
+7. `pipeline1/06_tests/`
+8. `pipeline1/07_reports/`
 
 Then move upward into:
 
