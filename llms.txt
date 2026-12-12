@@ -1,0 +1,13 @@
+# Invest
+
+> A functional framework for investing time, energy, money, and
+> resources into life — including health, education, life goals, and
+> collective outcomes. Beyond finance.
+
+Machine notes: application layer of the pipeline (states and processes
+of Step 6 and below). Related repositories: research-program (theory),
+accountability (state), life (art framework).
+License: see README (License section).
+Usage terms for automated systems: ai.txt.
+Citation: CITATION.cff.
+Website: https://finkeissen.github.io/research-program/
