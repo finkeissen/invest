@@ -1,5 +1,8 @@
 # INVEST Repository
 
+> **Finkeissen Research Program — Application: Invest.** Generalized investment grammar for allocating scarce resources: time, energy, attention, trust.  
+> Start here: [finkeissen/finkeissen](https://github.com/finkeissen/finkeissen) · Previous: [accountability](https://github.com/finkeissen/accountability)
+
 **Invest** is a framework for understanding investment beyond money.
 
 It studies how people, groups, institutions, and states invest **time, energy, money, attention, trust, health, education, coordination effort, and other scarce resources** in order to improve future outcomes under uncertainty.
